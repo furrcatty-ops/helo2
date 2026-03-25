@@ -1,0 +1,12 @@
+{
+  "api-gateway": {
+    "auth-service": 0.7
+  },
+  "auth-service": {
+    "payment-service": 0.8
+  },
+  "payment-service": {
+    "database": 0.9,
+    "notification-service": 0.6
+  }
+}

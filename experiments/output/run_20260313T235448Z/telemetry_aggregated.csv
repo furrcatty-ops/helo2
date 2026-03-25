@@ -1,0 +1,6 @@
+service,cpu_percent,mem_mb,latency_ms,error_rate,req_throughput
+api-gateway,0.0,0.0,nan,0.0,1.4663645671369425
+auth-service,0.0,0.0,nan,0.0,1.4575695954535435
+payment-service,0.0,0.0,nan,0.6327736831003973,1.46835357418614
+notification-service,0.0,0.0,nan,0.0,0.8279089624595314
+database,0.0,0.0,nan,0.0,0.8285003365912008

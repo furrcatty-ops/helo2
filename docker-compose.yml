@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  api-gateway:
+    build: ./services/api-gateway
+    ports:
+      - '8000:8000'
+    environment:
+      - SERVICE_NAME=api-gateway
+      - DOWNSTREAM=http://auth-service:8001
+  auth-service:
+    build: ./services/auth-service
+    ports:
+      - '8001:8001'
+    environment:
+      - SERVICE_NAME=auth-service
+      - DOWNSTREAM=http://payment-service:8002
+  payment-service:
+    build: ./services/payment-service
+    ports:
+      - '8002:8002'
+    environment:
+      - SERVICE_NAME=payment-service
+      - DOWNSTREAM=http://notification-service:8003,http://database:8004
+  notification-service:
+    build: ./services/notification-service
+    ports:
+      - '8003:8003'
+    environment:
+      - SERVICE_NAME=notification-service
+      - DOWNSTREAM=
+  database:
+    build: ./database
+    ports:
+      - '8004:8004'
+    environment:
+      - SERVICE_NAME=database
+      - DOWNSTREAM=
+
+  prometheus:
+    image: prom/prometheus:latest
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - '9090:9090'
+
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:latest
+    ports:
+      - '8080:8080'
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:ro
+      - /sys:/sys:ro
+      - /var/lib/docker/:/var/lib/docker:ro
+
+networks:
+  default:
+    name: cape-network

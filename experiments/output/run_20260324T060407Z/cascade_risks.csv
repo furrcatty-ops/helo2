@@ -1,0 +1,4 @@
+origin,source,target,hop,path,anomaly_score,dependency_weight,traffic_load,path_contrib,cascade_risk,total_node_risk
+payment-service,payment-service,database,1,payment-service->database,1.0,0.9,1.0,0.9,0.9,0.9
+payment-service,payment-service,notification-service,1,payment-service->notification-service,1.0,0.6,1.0,0.6,0.6,0.6
+api-gateway,api-gateway,auth-service,1,api-gateway->auth-service,0.1414110859992111,0.7,0.9980728194276571,0.09879699291109165,0.09879699291109165,0.09879699291109165

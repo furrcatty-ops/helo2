@@ -1,0 +1,8 @@
+origin,source,target,hop,path,anomaly_score,dependency_weight,traffic_load,path_contrib,cascade_risk,total_node_risk
+auth-service,auth-service,payment-service,1,auth-service->payment-service,1.0,0.8,1.0,0.68,0.68,0.9118773635108455
+auth-service,payment-service,database,2,auth-service->payment-service->database,1.0,0.9,1.0,0.5202000000000001,0.5202000000000001,0.6975861830857969
+auth-service,payment-service,notification-service,2,auth-service->payment-service->notification-service,1.0,0.6,1.0,0.3468,0.3468,0.46505745539053117
+api-gateway,api-gateway,auth-service,1,api-gateway->auth-service,0.5750901795173914,0.7,0.9965441035574939,0.3409961228100668,0.3409961228100668,0.3409961228100668
+api-gateway,auth-service,payment-service,2,api-gateway->auth-service->payment-service,0.5750901795173914,0.8,0.9965441035574939,0.23187736351084545,0.23187736351084545,0.9118773635108455
+api-gateway,payment-service,database,3,api-gateway->auth-service->payment-service->database,0.5750901795173914,0.9,0.9965441035574939,0.17738618308579676,0.17738618308579676,0.6975861830857969
+api-gateway,payment-service,notification-service,3,api-gateway->auth-service->payment-service->notification-service,0.5750901795173914,0.6,0.9965441035574939,0.11825745539053119,0.11825745539053119,0.46505745539053117

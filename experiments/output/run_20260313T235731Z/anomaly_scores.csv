@@ -1,0 +1,6 @@
+service,anomaly_score
+payment-service,1.0
+database,0.5060898941178463
+notification-service,0.5060898941178463
+api-gateway,0.12863845817530128
+auth-service,0.0

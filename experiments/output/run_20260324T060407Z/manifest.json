@@ -1,0 +1,32 @@
+{
+  "run_id": "run_20260324T060407Z",
+  "started_at": "2026-03-24T06:04:07.660300+00:00",
+  "finished_at": "2026-03-24T06:06:05.515702+00:00",
+  "parameters": {
+    "duration": 90,
+    "traffic_interval": 0.1,
+    "inject_service": "payment-service",
+    "inject_at": 30,
+    "inject_for": 30,
+    "cpu_burn_ms": 50,
+    "delay_ms": 150,
+    "error_rate": 0.2,
+    "cascade_max_hops": 1,
+    "cascade_damping": 1.0,
+    "cascade_min_contribution": 0.0
+  },
+  "artifacts": {
+    "telemetry_raw": "C:\\Users\\Nikhil\\OneDrive\\Desktop\\CAPE\\cape-system\\experiments\\output\\run_20260324T060407Z\\telemetry_raw.csv",
+    "telemetry_aggregated": "C:\\Users\\Nikhil\\OneDrive\\Desktop\\CAPE\\cape-system\\experiments\\output\\run_20260324T060407Z\\telemetry_aggregated.csv",
+    "anomaly_scores": "C:\\Users\\Nikhil\\OneDrive\\Desktop\\CAPE\\cape-system\\experiments\\output\\run_20260324T060407Z\\anomaly_scores.csv",
+    "cascade_risks": "C:\\Users\\Nikhil\\OneDrive\\Desktop\\CAPE\\cape-system\\experiments\\output\\run_20260324T060407Z\\cascade_risks.csv"
+  },
+  "latest_aliases": {
+    "telemetry_raw": "C:\\Users\\Nikhil\\OneDrive\\Desktop\\CAPE\\cape-system\\experiments\\output\\telemetry_raw.csv",
+    "telemetry_aggregated": "C:\\Users\\Nikhil\\OneDrive\\Desktop\\CAPE\\cape-system\\experiments\\output\\telemetry_aggregated.csv",
+    "anomaly_scores": "C:\\Users\\Nikhil\\OneDrive\\Desktop\\CAPE\\cape-system\\experiments\\output\\anomaly_scores.csv",
+    "cascade_risks": "C:\\Users\\Nikhil\\OneDrive\\Desktop\\CAPE\\cape-system\\experiments\\output\\cascade_risks.csv"
+  },
+  "sample_count": 95,
+  "service_count": 5
+}
